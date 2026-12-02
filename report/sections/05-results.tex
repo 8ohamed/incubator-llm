@@ -215,3 +215,15 @@
   264 s. These sessions loaded fewer of the assistant's own instructions than those of
   \Cref{tab:results-cost}, about 13 thousand tokens fewer per turn, so their tokens are not
   compared with that table.
+
+  \subsection{Another model}
+  \label{sec:results-codex}
+
+  To see whether the answers depend on the model, the author and the supervisor asked F1 to F3 and
+  I1 to I3, each in its own scenario, of the unchanged improved skills in another assistant,
+  OpenAI's Codex \cite{openai2026codex}, running GPT-6.2 Sol at high effort
+  \cite{openai2026gpt62}, once each. These runs were not scored, and their answers are in the
+  reproducibility package (\Cref{app:repro}). Every answer gave the verdicts and values of the
+  improved skills with Claude: the same figures for the three control questions, and 253 s,
+  245 s and no limit within the tool's 6 hours for I1 to I3, with I1 and I2 again at the raw
+  limit.

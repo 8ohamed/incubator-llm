@@ -1,0 +1,27 @@
+  \section{Reproducibility package}
+  \label{app:repro}
+
+  The advisory layer, as every run of \Cref{sec:results} used it, is published at
+  \begin{center}
+    \url{https://github.com/8ohamed/incubator-llm}
+  \end{center}
+  The version described here is commit \texttt{e54a0d3}. The repository holds what a session of
+  \Cref{sec:runs} had in its folder: the tools (\texttt{tools/}), the trimmed copy of the twin's
+  code they wrap (\texttt{incubator\_dt/}), the domain knowledge (\texttt{domain\_knowledge/}),
+  the four scenario states A to D (\texttt{state/}) and both versions of the two skills, the
+  original and the improved (\Cref{app:skills}). The skills are given twice, in
+  \texttt{.claude/skills/} for Claude Code and in \texttt{.agents/skills/} for Codex. The
+  repository also holds the source of this report.
+
+  The file \texttt{reproducibility overview.md} gives the steps to rerun a question. It sets one
+  version of the skills (or none), copies the scenario's state over the current state, opens a
+  new session with memory off, types the prompt exactly as listed and gives the fixed reply of
+  \Cref{sec:runs} if the assistant asks something back. It lists the prompts of all sixteen
+  questions, F1 to N2 and the unseen U1 and U2, and, for comparison, the answer and the tokens of
+  each run reported in \Cref{sec:results}. The file \texttt{codex\_demo.md} gives the answers of
+  the six runs in Codex (\Cref{sec:results-codex}). The tools can also be run without a language
+  model, from the command line, and the README shows how.
+
+  The reference (\Cref{sec:reference}), the coded search (\Cref{sec:coded}), the scoring and the
+  recorded transcripts are not part of the package. They belong to the evaluation, not to the
+  layer, and the answers they scored are reproduced in \Cref{app:answers}.

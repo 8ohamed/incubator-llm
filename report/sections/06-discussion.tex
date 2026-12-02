@@ -172,8 +172,16 @@
     \item \textbf{Delegate first and code what recurs} (\Cref{sec:build-or-ask}).
   \end{enumerate}
 
-  One twin and one added capability show that the structure allows this reuse, not that it holds
-  in general.
+  The layer also carried over to another model. With the improved skills, Codex gave the same
+  answers as Claude on all six questions it was asked (\Cref{sec:results-codex}), including the
+  inverse ones, where the search is the model's own. Without skills, Claude on the same tools
+  advised 240 s for I1 and I2 and led I3 with a limit of its own (\Cref{sec:results-closeness}).
+  The answers therefore follow from the skills and the tools more than from the model that reads
+  them. The model is a part that can be exchanged, and the layer works as a framework rather than
+  as prompts tuned to one model.
+
+  One twin, one added capability and six questions in a second model show that the structure
+  allows this reuse, not that it holds in general.
 
   \subsection{Limitations}
   \label{sec:limitations}
@@ -184,7 +192,7 @@
   for U1 and U2, the supervisor, not collected from operators. The nine repeats of each
   inverse question were compared on their answers and labels only. The original skills' handling of inverse questions changed with what else the
   session held (\Cref{sec:freedom}), so their results describe the layer alone. Larger searches
-  or other models may differ. With a slower simulation the number of runs (124 by the model
+  may differ, and a second model answered only six questions, once each and unscored. With a slower simulation the number of runs (124 by the model
   on I4 against the coded search's 39, and up to 2321 on U1) would dominate the time.
 
   Both sides of the comparison had some hindsight. The improved skills were written after the
