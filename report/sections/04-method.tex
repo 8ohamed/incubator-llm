@@ -225,8 +225,10 @@
   \label{sec:metrics}
 
   \textbf{Closeness, part (a).} Scored on the inverse questions, with the control questions as a
-  check. The value an operator would act on is taken literally in seconds (``about four
-  minutes'' is 240 s, and for a range it is the end acted on). The metric is its signed distance from the
+  check. The value an answer leads with, the one an operator would act on, is taken literally in
+  seconds (``about four minutes'' is 240 s, and for a range it is the end acted on). A guard the
+  answer adds beside it, such as advice to stay a little under that value, is reported but not
+  scored. The metric is its signed distance from the
   raw reference, as an optimality gap measures an optimiser against a known optimum
   \cite{yang2024opro}. Alongside it are whether the answer gets the same verdict and whether it
   also meets the guarded reference. The sign carries the risk: a longer duration or an earlier opening than the reference
